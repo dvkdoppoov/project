@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  background-color: #111;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.vidio-container {
+  padding: 20px;
+}
+
+.vidio-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.vidio-header h1 {
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.vidio-header p {
+  color: #aaa;
+}
+
+.vidio-search {
+  padding: 10px;
+  margin-top: 15px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 6px;
+  border: none;
+}
+
+.vidio-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.vidio-player {
+  width: 100%;
+  max-width: 800px;
+}
+
+.vidio-iframe,
+.vidio-html5 {
+  width: 100%;
+  height: 450px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.vidio-selected-info {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.vidio-selected-info h2 {
+  font-size: 24px;
+}
+
+.vidio-selected-info p {
+  color: #bbb;
+  margin-top: 5px;
+}
+
+.vidio-list {
+  width: 100%;
+  max-width: 900px;
+  margin-top: 40px;
+}
+
+.vidio-list h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.vidio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.vidio-card {
+  background: #222;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.vidio-card:hover {
+  background: #333;
+  transform: scale(1.03);
+}
+
+.vidio-card h4 {
+  margin: 0 0 5px;
+}
+
+.vidio-card p {
+  color: #999;
+  font-size: 14px;
+}

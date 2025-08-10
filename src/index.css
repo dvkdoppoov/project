@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #eaffea;
+}
+
+.todo-app {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #dfffdc;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  background-color: #123c1d;
+  color: #d6ff74;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.input-group {
+  display: flex;
+  margin: 15px 0;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #a1e39f;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.input-group button {
+  background-color: #bfff2f;
+  border: none;
+  font-size: 24px;
+  padding: 0 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.task {
+  background-color: white;
+  padding: 12px;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.task.done {
+  background-color: #e4ffe4;
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task input {
+  margin-right: 10px;
+}
+

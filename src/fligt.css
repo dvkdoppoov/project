@@ -1,0 +1,35 @@
+.box {
+      
+    border-radius: 10px; 
+    width: 300px ;
+    padding: 100px;
+    margin-left: 730px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+}
+input {
+    border-radius: 5px;
+    width: 300px;
+}
+
+
+ 
+ button {
+    width: 300px;
+    height: 30px;
+    background-color: rgb(7, 241, 66);
+    color: white;
+    border: radius 5px ;
+ }
+ .fj {
+    width: 150px ;
+    border: radius 5px;
+    background-color: rgb(0, 107, 247);
+ }
+ .uj {
+     width: 150px ;
+    border: radius 5px;
+    background-color: rgb(0, 119, 255);
+ }
